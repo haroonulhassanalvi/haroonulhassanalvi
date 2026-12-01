@@ -55,11 +55,6 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=haroonulhassanalvi&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haroonulhassanalvi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=haroonulhassanalvi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
@@ -67,12 +62,10 @@
 
 ### 🏆 Featured Projects
 
-| Project | Description | Link |
-|---------|-------------|------|
-| 📇 Rawabit Directory | Digital business directory app (Flutter + Firebase) — live on Play Store | [rawabitdirectory.com](https://rawabitdirectory.com) |
-| 💊 Alvi Karobar Manager | Business management app — inventory, sales, customers (React + Supabase) | Private — demo on request |
-| 🔒 Alvi Vault | Encrypted personal password manager (React + Web Crypto API) | Private — demo on request |
-| 🛍️ ASQ Store | WooCommerce store — attars, arqiyat & organic foods | [asqhouse.com](https://asqhouse.com) |
+- 📇 **Rawabit Directory** — Digital business directory app (Flutter + Firebase), live on Play Store — [rawabitdirectory.com](https://rawabitdirectory.com)
+- 💊 **Alvi Karobar Manager** — Business management app, inventory / sales / customers (React + Supabase) — Private, demo on request
+- 🔒 **Alvi Vault** — Encrypted personal password manager (React + Web Crypto API) — Private, demo on request
+- 🛍️ **ASQ Store** — WooCommerce store, attars / arqiyat / organic foods — [asqhouse.com](https://asqhouse.com)
 
 > Client-work repos are private — live links and demos above.
 
