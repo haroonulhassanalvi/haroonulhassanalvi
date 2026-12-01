@@ -7,6 +7,10 @@
 <p align="center">
   <a href="https://haroonhassan.online"><img src="https://img.shields.io/badge/Portfolio-haroonhassan.online-0EA5E9?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/haroon-ul-hassan-alvi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.facebook.com/haroonulhassanalvi"><img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="https://www.instagram.com/haroonulhassanalvi"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.tiktok.com/@haroonulhassanalvi"><img src="https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@Haroonulhassanalvi"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
 </p>
 
 ---
@@ -78,6 +82,10 @@
 
 - 🌐 **Website:** [haroonhassan.online](https://haroonhassan.online)
 - 💼 **LinkedIn:** [haroon-ul-hassan-alvi](https://www.linkedin.com/in/haroon-ul-hassan-alvi/)
+- 📘 **Facebook:** [haroonulhassanalvi](https://www.facebook.com/haroonulhassanalvi)
+- 📸 **Instagram:** [haroonulhassanalvi](https://www.instagram.com/haroonulhassanalvi)
+- 🎵 **TikTok:** [haroonulhassanalvi](https://www.tiktok.com/@haroonulhassanalvi)
+- ▶️ **YouTube:** [Haroonulhassanalvi](https://www.youtube.com/@Haroonulhassanalvi)
 - 📧 **Email:** haroonulhassanalvi@gmail.com
 
 <p align="center">
